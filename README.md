@@ -1,5 +1,4 @@
 # Fingerprint-Based Smart Attendance System
-![Prototype](images/WhatsApp Image 2026-12-16 at 12.56.27.jpeg)
 
 STM32 NUCLEO-C031C6 + R307S fingerprint sensor + SSD1306 OLED + buzzer.
 Marks PRESENT / ABSENT and logs to Google Sheets.
